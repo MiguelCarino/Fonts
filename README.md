@@ -73,6 +73,26 @@ name table:
 [`vendor/README.md`](vendor/README.md)). Everything else is dependency-free
 vanilla JS.
 
+## Dependencies per platform
+
+| | Use | Develop and test |
+|---|---|---|
+| **Linux** | any current browser | Python 3 for the local server, Node 20+ for the tests (no packages) |
+| **macOS** | any current browser | the same, from Homebrew |
+| **Windows** | any current browser | the same; run each test with `node tests/<name>.test.js` (`tests/run.sh` is `sh`) |
+
+```
+# Fedora (on an Atomic desktop, inside a toolbox)
+sudo dnf install python3 nodejs
+# Debian 13+ / Ubuntu
+sudo apt install python3 nodejs
+# macOS, Homebrew
+brew install python node
+# Windows
+winget install --id Python.Python.3.13
+winget install --id OpenJS.NodeJS.LTS
+```
+
 ## Local dev
 
 ```sh
